@@ -10,6 +10,6 @@ type MockEnvironmentBuilder struct {
 }
 
 func (m *MockEnvironmentBuilder) FromFile(file string) (Environment, error) {
-	args := m.Called(file)
-	return args.Get(0).(Environment), args.Error(1)
+	_ = "STUB: not implemented"
+	return *new(Environment), nil
 }

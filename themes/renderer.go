@@ -15,22 +15,11 @@ const (
 type Renderer struct{}
 
 func (r *Renderer) Render(w io.Writer, theme *Theme, collection postman.Collection) error {
-	tmpl, err := template.New(templateName).Funcs(r.getTemplateHelpers()).ParseFiles(theme.Files...)
-	if err != nil {
-		return err
-	}
-	return tmpl.ExecuteTemplate(w, mainThemeFile, collection)
+	_ = "STUB: not implemented"
+	return nil
 }
 
 func (r *Renderer) getTemplateHelpers() template.FuncMap {
-	return template.FuncMap{
-		"curlSnippet":  curlSnippet,
-		"findResponse": helperFindResponse,
-		"hasContent":   helperHasContent,
-		"httpSnippet":  helperHttpSnippet,
-		"indentJSON":   helperIndentJSON,
-		"inline":       helperInline,
-		"markdown":     helperMarkdown,
-		"slugify":      helperSlugify,
-	}
+	_ = "STUB: not implemented"
+	return *new(template.FuncMap)
 }

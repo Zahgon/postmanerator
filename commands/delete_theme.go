@@ -1,11 +1,7 @@
 package commands
 
 import (
-	"errors"
-	"fmt"
-
 	"github.com/aubm/postmanerator/configuration"
-	"github.com/fatih/color"
 )
 
 type DeleteTheme struct {
@@ -15,19 +11,6 @@ type DeleteTheme struct {
 	} `inject:""`
 }
 
-func (c *DeleteTheme) Is(name string) bool {
-	return name == CmdThemesDelete
-}
+func (c *DeleteTheme) Is(name string) bool { _ = "STUB: not implemented"; return false }
 
-func (c *DeleteTheme) Do() error {
-	if len(c.Config.Args) < 3 {
-		return errors.New("You must provide the name of the theme you want to delete")
-	}
-
-	if err := c.Themes.Delete(c.Config.Args[2]); err != nil {
-		return err
-	}
-
-	fmt.Fprintln(c.Config.Out, color.GreenString("Theme successfully deleted"))
-	return nil
-}
+func (c *DeleteTheme) Do() error { _ = "STUB: not implemented"; return nil }

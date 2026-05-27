@@ -10,6 +10,6 @@ type MockCollectionBuilder struct {
 }
 
 func (m *MockCollectionBuilder) FromFile(file string, options BuilderOptions) (Collection, error) {
-	args := m.Called(file, options)
-	return args.Get(0).(Collection), args.Error(1)
+	_ = "STUB: not implemented"
+	return *new(Collection), nil
 }

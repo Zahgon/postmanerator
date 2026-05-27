@@ -11,5 +11,6 @@ type MockGitAgent struct {
 }
 
 func (m *MockGitAgent) Clone(args []string, options CloneOptions) error {
-	return m.Called(args, options).Error(0)
+	_ = "STUB: not implemented"
+	return nil
 }

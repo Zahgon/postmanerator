@@ -1,8 +1,6 @@
 package commands
 
 import (
-	"fmt"
-
 	"github.com/aubm/postmanerator/configuration"
 )
 
@@ -13,19 +11,6 @@ type ListThemes struct {
 	} `inject:""`
 }
 
-func (c *ListThemes) Is(name string) bool {
-	return name == CmdThemesList
-}
+func (c *ListThemes) Is(name string) bool { _ = "STUB: not implemented"; return false }
 
-func (c *ListThemes) Do() error {
-	themeList, err := c.Themes.List()
-	if err != nil {
-		return err
-	}
-
-	for _, theme := range themeList {
-		fmt.Fprintln(c.Config.Out, theme)
-	}
-
-	return nil
-}
+func (c *ListThemes) Do() error { _ = "STUB: not implemented"; return nil }
